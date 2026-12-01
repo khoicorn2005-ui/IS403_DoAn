@@ -1,0 +1,9 @@
+Model,Horizon,RMSE,Minutes,Best_epoch,Epochs_ran,Parameters,N_Test,Prediction_file
+LSTM,1,8.1791,15.25,11,16,12193,76500,W3_lstm_h01_preds.parquet
+GRU,1,8.298,6.68,2,7,24641,76500,W3_gru_h01_preds.parquet
+LSTM,7,8.1429,13.04,11,16,12193,76500,W3_lstm_h07_preds.parquet
+GRU,7,8.175,6.13,2,7,24641,76500,W3_gru_h07_preds.parquet
+LSTM,14,8.1244,12.1,11,16,12193,76500,W3_lstm_h14_preds.parquet
+GRU,14,8.2207,6.72,2,7,24641,76500,W3_gru_h14_preds.parquet
+LSTM,30,8.1798,16.61,19,20,12193,76500,W3_lstm_h30_preds.parquet
+GRU,30,8.4142,8.3,5,10,24641,76500,W3_gru_h30_preds.parquet

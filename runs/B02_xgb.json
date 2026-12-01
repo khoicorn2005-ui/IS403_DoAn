@@ -1,0 +1,37 @@
+{
+  "run_id": "B02_xgb",
+  "timestamp": "2026-11-24 11:11:10",
+  "seed": 42,
+  "utils_version": "11-11-2026-v2",
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "objective": "reg:squarederror",
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "metrics": {
+    "RMSE": 7.8255,
+    "MAE": 6.0305,
+    "R2": 0.9332,
+    "MAPE": 12.33,
+    "MSE": 61.24,
+    "Bias": -0.3288
+  },
+  "monthly_rmse": {
+    "Thang_8": 8.38,
+    "Thang_9": 7.96,
+    "Thang_10": 7.72,
+    "Thang_11": 8.04,
+    "Thang_12": 6.97,
+    "Mean_5M": 7.81,
+    "Std_5M": 0.53,
+    "CV_pct": 6.79
+  },
+  "minutes": 1.0545,
+  "ram_gb": 1.2638
+}

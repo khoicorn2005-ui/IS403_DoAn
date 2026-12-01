@@ -1,0 +1,26 @@
+{
+  "run_id": "thu_B01_lr",
+  "timestamp": "2026-11-11 06:33:42",
+  "seed": 42,
+  "params": {
+    "model": "LR"
+  },
+  "metrics": {
+    "RMSE": 9.0929,
+    "MAE": 6.9706,
+    "R2": 0.9098,
+    "MAPE": 14.24,
+    "MSE": 82.68,
+    "Bias": 0.3537
+  },
+  "monthly_rmse": {
+    "Thang_8": 9.47,
+    "Thang_9": 8.52,
+    "Thang_10": 8.34,
+    "Thang_11": 9.48,
+    "Thang_12": 9.57,
+    "Mean_5M": 9.08,
+    "Std_5M": 0.59,
+    "CV_pct": 6.55
+  }
+}

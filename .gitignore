@@ -1,0 +1,18 @@
+# Chặn dữ liệu lớn & tệp dự báo không đổi (đã lưu trên Google Drive)
+data/
+preds/
+runs/*.keras
+runs/*.parquet
+
+# Chặn thư mục tạm nội bộ & bản sao lưu cục bộ
+_audit_tmp/
+_backup_before_fix/
+_ref_docs/
+notebooks/__pycache__/
+IS403_DoAn.html
+
+# Chặn tệp khóa tạm sinh ra khi đang mở Word / Excel
+~$*
+*.tmp
+Thumbs.db
+.DS_Store

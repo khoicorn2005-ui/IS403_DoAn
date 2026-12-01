@@ -1,0 +1,38 @@
+{
+  "run_id": "B03_cnn",
+  "timestamp": "2026-11-20 20:32:05",
+  "seed": 42,
+  "utils_version": "11-11-2026-v2",
+  "params": {
+    "filters": [
+      32,
+      64
+    ],
+    "kernel_size": 3,
+    "dense_units": 50,
+    "lr": 0.001,
+    "dropout": 0.0
+  },
+  "metrics": {
+    "RMSE": 8.0406,
+    "MAE": 6.166,
+    "R2": 0.9295,
+    "MAPE": 12.48,
+    "MSE": 64.65,
+    "Bias": -0.8438
+  },
+  "monthly_rmse": {
+    "Thang_8": 8.32,
+    "Thang_9": 8.04,
+    "Thang_10": 7.76,
+    "Thang_11": 8.76,
+    "Thang_12": 7.28,
+    "Mean_5M": 8.03,
+    "Std_5M": 0.56,
+    "CV_pct": 6.97
+  },
+  "minutes": 19.08,
+  "best_epoch": 5,
+  "stopped_epoch": 15,
+  "params_count": 105093
+}

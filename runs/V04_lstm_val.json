@@ -1,0 +1,35 @@
+{
+  "run_id": "V04_lstm_val",
+  "timestamp": "2026-11-21 11:33:49",
+  "seed": 42,
+  "utils_version": "11-11-2026-v2",
+  "params": {
+    "model": "LSTM",
+    "units": 32,
+    "dropout": 0.2,
+    "learning_rate": 0.001,
+    "loss": "mse",
+    "max_epochs": 100,
+    "batch_size": 64,
+    "patience": 10,
+    "restore_best_weights": true,
+    "seed": 42,
+    "T": 29,
+    "d": 62,
+    "fit_features_until": "2016-08-30",
+    "train_file": "feat_val80_v2.parquet",
+    "test_features_file": "feat_full_v2.parquet"
+  },
+  "metrics": {
+    "RMSE": 7.9676,
+    "MAE": 6.098,
+    "R2": 0.934,
+    "MAPE": 12.68,
+    "MSE": 63.48,
+    "Bias": -1.0966
+  },
+  "minutes": 24.93,
+  "best_epoch": 10,
+  "epochs_ran": 20,
+  "parameters": 12193
+}

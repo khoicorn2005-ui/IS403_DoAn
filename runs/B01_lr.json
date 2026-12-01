@@ -1,0 +1,29 @@
+{
+  "run_id": "B01_lr",
+  "timestamp": "2026-11-24 11:11:09",
+  "seed": 42,
+  "utils_version": "11-11-2026-v2",
+  "params": {
+    "model": "LR"
+  },
+  "metrics": {
+    "RMSE": 8.4899,
+    "MAE": 6.6243,
+    "R2": 0.9214,
+    "MAPE": 14.72,
+    "MSE": 72.08,
+    "Bias": 0.7396
+  },
+  "monthly_rmse": {
+    "Thang_8": 8.9,
+    "Thang_9": 8.41,
+    "Thang_10": 8.14,
+    "Thang_11": 8.74,
+    "Thang_12": 8.24,
+    "Mean_5M": 8.49,
+    "Std_5M": 0.33,
+    "CV_pct": 3.89
+  },
+  "minutes": 0.1124,
+  "ram_gb": 1.8921
+}

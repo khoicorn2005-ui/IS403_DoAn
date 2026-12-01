@@ -1,0 +1,35 @@
+{
+  "run_id": "V05_gru_val",
+  "timestamp": "2026-11-21 11:08:35",
+  "seed": 42,
+  "utils_version": "11-11-2026-v2",
+  "params": {
+    "model": "GRU",
+    "units": 64,
+    "dropout": 0.2,
+    "learning_rate": 0.001,
+    "loss": "mse",
+    "max_epochs": 100,
+    "batch_size": 64,
+    "patience": 10,
+    "restore_best_weights": true,
+    "seed": 42,
+    "T": 29,
+    "d": 62,
+    "fit_features_until": "2016-08-30",
+    "train_file": "feat_val80_v2.parquet",
+    "test_features_file": "feat_full_v2.parquet"
+  },
+  "metrics": {
+    "RMSE": 7.9841,
+    "MAE": 6.1009,
+    "R2": 0.9337,
+    "MAPE": 12.61,
+    "MSE": 63.75,
+    "Bias": -0.9129
+  },
+  "minutes": 14.6,
+  "best_epoch": 2,
+  "epochs_ran": 12,
+  "parameters": 24641
+}

@@ -1,0 +1,23 @@
+{
+  "run_id": "V06_cnnlstm_val",
+  "timestamp": "2026-11-20 20:56:11",
+  "seed": 42,
+  "utils_version": "11-11-2026-v2",
+  "params": {
+    "conv_filters": 32,
+    "lstm_units": 32,
+    "dropout": 0.3,
+    "lr": 0.001
+  },
+  "metrics": {
+    "RMSE": 7.945,
+    "MAE": 6.082,
+    "R2": 0.9344,
+    "MAPE": 12.69,
+    "MSE": 63.12,
+    "Bias": -1.0351
+  },
+  "best_epoch": 4,
+  "stopped_epoch": 14,
+  "params_count": 14337
+}

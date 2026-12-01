@@ -1,0 +1,242 @@
+[
+  {
+    "config": 1,
+    "fold": 1,
+    "max_depth": 4,
+    "learning_rate": 0.03,
+    "n_estimators": 200,
+    "RMSE": 7.6384
+  },
+  {
+    "config": 2,
+    "fold": 1,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "n_estimators": 300,
+    "RMSE": 7.5022
+  },
+  {
+    "config": 3,
+    "fold": 1,
+    "max_depth": 4,
+    "learning_rate": 0.1,
+    "n_estimators": 500,
+    "RMSE": 7.4494
+  },
+  {
+    "config": 4,
+    "fold": 1,
+    "max_depth": 6,
+    "learning_rate": 0.03,
+    "n_estimators": 300,
+    "RMSE": 7.4336
+  },
+  {
+    "config": 5,
+    "fold": 1,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "n_estimators": 200,
+    "RMSE": 7.4401
+  },
+  {
+    "config": 6,
+    "fold": 1,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "n_estimators": 300,
+    "RMSE": 7.399
+  },
+  {
+    "config": 7,
+    "fold": 1,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "n_estimators": 500,
+    "RMSE": 7.3729
+  },
+  {
+    "config": 8,
+    "fold": 1,
+    "max_depth": 8,
+    "learning_rate": 0.03,
+    "n_estimators": 500,
+    "RMSE": 7.3838
+  },
+  {
+    "config": 9,
+    "fold": 1,
+    "max_depth": 8,
+    "learning_rate": 0.05,
+    "n_estimators": 300,
+    "RMSE": 7.3761
+  },
+  {
+    "config": 10,
+    "fold": 1,
+    "max_depth": 8,
+    "learning_rate": 0.1,
+    "n_estimators": 200,
+    "RMSE": 7.4088
+  },
+  {
+    "config": 1,
+    "fold": 2,
+    "max_depth": 4,
+    "learning_rate": 0.03,
+    "n_estimators": 200,
+    "RMSE": 6.6721
+  },
+  {
+    "config": 2,
+    "fold": 2,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "n_estimators": 300,
+    "RMSE": 6.5148
+  },
+  {
+    "config": 3,
+    "fold": 2,
+    "max_depth": 4,
+    "learning_rate": 0.1,
+    "n_estimators": 500,
+    "RMSE": 6.3759
+  },
+  {
+    "config": 4,
+    "fold": 2,
+    "max_depth": 6,
+    "learning_rate": 0.03,
+    "n_estimators": 300,
+    "RMSE": 6.4635
+  },
+  {
+    "config": 5,
+    "fold": 2,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "n_estimators": 200,
+    "RMSE": 6.4215
+  },
+  {
+    "config": 6,
+    "fold": 2,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "n_estimators": 300,
+    "RMSE": 6.3619
+  },
+  {
+    "config": 7,
+    "fold": 2,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "n_estimators": 500,
+    "RMSE": 6.3224
+  },
+  {
+    "config": 8,
+    "fold": 2,
+    "max_depth": 8,
+    "learning_rate": 0.03,
+    "n_estimators": 500,
+    "RMSE": 6.315
+  },
+  {
+    "config": 9,
+    "fold": 2,
+    "max_depth": 8,
+    "learning_rate": 0.05,
+    "n_estimators": 300,
+    "RMSE": 6.3722
+  },
+  {
+    "config": 10,
+    "fold": 2,
+    "max_depth": 8,
+    "learning_rate": 0.1,
+    "n_estimators": 200,
+    "RMSE": 6.3429
+  },
+  {
+    "config": 1,
+    "fold": 3,
+    "max_depth": 4,
+    "learning_rate": 0.03,
+    "n_estimators": 200,
+    "RMSE": 8.4066
+  },
+  {
+    "config": 2,
+    "fold": 3,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "n_estimators": 300,
+    "RMSE": 8.1252
+  },
+  {
+    "config": 3,
+    "fold": 3,
+    "max_depth": 4,
+    "learning_rate": 0.1,
+    "n_estimators": 500,
+    "RMSE": 8.0225
+  },
+  {
+    "config": 4,
+    "fold": 3,
+    "max_depth": 6,
+    "learning_rate": 0.03,
+    "n_estimators": 300,
+    "RMSE": 8.0687
+  },
+  {
+    "config": 5,
+    "fold": 3,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "n_estimators": 200,
+    "RMSE": 8.049
+  },
+  {
+    "config": 6,
+    "fold": 3,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "n_estimators": 300,
+    "RMSE": 8.0244
+  },
+  {
+    "config": 7,
+    "fold": 3,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "n_estimators": 500,
+    "RMSE": 8.0514
+  },
+  {
+    "config": 8,
+    "fold": 3,
+    "max_depth": 8,
+    "learning_rate": 0.03,
+    "n_estimators": 500,
+    "RMSE": 8.0158
+  },
+  {
+    "config": 9,
+    "fold": 3,
+    "max_depth": 8,
+    "learning_rate": 0.05,
+    "n_estimators": 300,
+    "RMSE": 8.0002
+  },
+  {
+    "config": 10,
+    "fold": 3,
+    "max_depth": 8,
+    "learning_rate": 0.1,
+    "n_estimators": 200,
+    "RMSE": 8.0574
+  }
+]
