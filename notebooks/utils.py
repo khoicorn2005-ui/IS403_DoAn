@@ -61,6 +61,11 @@ def early_stop_split(df, train_mask, val_ratio=0.20):
  
 # ---------------------------------------------------------------------
 # 2. Dac trung nen chong ro ri (luon .shift(1) truoc khi cuon/ewm)
+# Luu y dong bo bao cao (Muc 2.2.1): Ham add_features() duoi day tao nhanh
+# 5 bien tre dai dien [1, 7, 14, 21, 28] phuc vu kiem thu nhanh leak_test();
+# bo Parquet chinh thuc (feat_base_v1 / feat_full_v2 / feat_val80_v2, 66 cot)
+# chua day du 28 dac trung do tre truc tiep (lag_1 den lag_28), cua so truot
+# mean/std (7, 14, 30) va EWM (span 7, 30), tat ca deu tinh tren .shift(1).
 # ---------------------------------------------------------------------
 def add_features(df):
     out = df.sort_values(['store', 'item', 'date']).reset_index(drop=True).copy()
@@ -82,6 +87,7 @@ def add_features(df):
         out[f'{col}_sin'] = np.sin(2 * np.pi * out[col] / period)
         out[f'{col}_cos'] = np.cos(2 * np.pi * out[col] / period)
     g = out.groupby(['store', 'item'])['sales']
+    # 5 moc tre dai dien cho leak_test(); bo Parquet chinh thuc co du 28 cot lag_1..lag_28
     for k in [1, 7, 14, 21, 28]:
         out[f'lag_{k}'] = g.shift(k).fillna(0.0)
     s1 = g.shift(1)
@@ -435,6 +441,8 @@ def apply_train_only_features(df_base, train_end):
     return out
 
 # === MULTISTEP_BLOCK_START (TUAN 3) ===
+# Dich lui xa them (h - 1) ngay doi voi toan bo 39 bien lich su trong Parquet:
+# 28 cot lag_1..lag_28 + 6 cot mean_*/std_* (7,14,30) + 2 cot ewm_* (7,30) + 3 cot stl_*
 MULTISTEP_SHIFT_PREFIXES = (
     'lag_', 'mean_', 'std_', 'roll_', 'ewm_', 'stl_'
 )
