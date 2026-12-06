@@ -16,3 +16,10 @@ IS403_DoAn.html
 *.tmp
 Thumbs.db
 .DS_Store
+
+# An tai lieu kiem toan & cau hinh noi bo khoi GitHub (van giu tren may)
+_member_changelogs/
+BAO_CAO_KIEM_TOAN_IS403.md
+BAO_CAO_KIEM_TOAN_IS403.docx
+.antigravityignore
+tree.txt
