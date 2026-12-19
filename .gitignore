@@ -23,3 +23,15 @@ BAO_CAO_KIEM_TOAN_IS403.md
 BAO_CAO_KIEM_TOAN_IS403.docx
 .antigravityignore
 tree.txt
+
+# Chặn các tệp sao lưu, rà soát nội bộ và bảng tự đánh giá cục bộ
+docs/BaoCao_IS403_BACKUP_20261217_1724.docx
+docs/BaoCao_IS403_BACKUP_20261217_2213.docx
+docs/IS403_ThucNghiem_BACKUP_20261217_1724.xlsx
+docs/Nhom15-TuDanhGia.docx
+docs/RA_SOAT_BAO_CAO_TRUOC_KHI_SUA.md
+figs/H3_horizon_degradation_BACKUP.png
+figs/H3_horizon_degradation_BACKUP_20261217_1724.png
+figs/H3_horizon_degradation_BACKUP_20261217_2216.png
+figs/H8_rossmann_fi_BACKUP.png
+figs/H8_rossmann_fi_BACKUP_20261217_1724.png
