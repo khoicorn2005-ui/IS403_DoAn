@@ -81,7 +81,7 @@ flowchart LR
 | **1** | **Dữ liệu & Causal STL** | Ghi 1.913 ngày bị khuyết còn 913.000 dòng; nhắc biến ngày lễ/khuyến mãi ở Store Item; không tách STL một phía. | Đủ `1.826 ngày × 500 = 913.000 dòng` (0 khuyết, 0 biến lễ); vá STL hai phía (`7,3235`) bằng **Causal STL một phía** về mức trung thực `7,8255`. |
 | **2** | **Tham số mạng Học sâu** | Bảng 6 ghi CNN `64.293`, LSTM `7.435`, GRU `32.791`, CNN-LSTM `32.000`. | Chứng minh bất khả thi đại số: riêng tầng `Flatten→Dense(50)` của CNN đã có `92.850 > 64.293` (chuẩn: `105.093`); `LSTM(32)` giải ra số đặc trưng $d \approx 24,83$ lẻ thập phân (chuẩn: `12.193`). |
 | **3** | **Ổn định tháng & GRU** | GRU hạng 2 (`8,02`); tự mâu thuẫn khi vừa khen XGBoost ổn định nhất vừa ghi CNN `CV = 1,48%`. | **LSTM** ổn định nhất (`CV = 2,12%`); XGBoost/CNN có CV cao hơn vì bắt nhạy nhịp giảm cầu tháng 12 (`6,97` / `7,28`). GRU (`64 units`) dừng sớm ở `epoch 2` (`Bias = −1,16`) lùi xuống hạng 5. |
-| **4** | **Dự báo đa bước 1–30 ngày** | Bỏ trống CNN-LSTM; lệch `h = 1` với Bảng 1 (`7,23` vs `7,95`); tính nhầm `(9,23 − 7,23)/7,23 = 27,66%` thành `18%`. | Bổ sung đầy đủ CNN-LSTM (`−0,06%`); dự báo trực tiếp chống rò rỉ giữ tốc độ suy giảm chỉ từ **`−0,06%` đến `+2,71%`** trên cả 6 mô hình. |
+| **4** | **Dự báo đa bước 1–30 ngày** | Bỏ trống CNN-LSTM; lệch `h = 1` với Bảng 1 (`7,23` vs `7,95`); tính nhầm `(9,23 − 7,23)/7,23 = 27,66%` thành `18%`. | Bổ sung đầy đủ CNN-LSTM (`−0,06%`); dự báo trực tiếp chống rò rỉ giữ tốc độ suy giảm chỉ từ **`−0,06%` đến `+2,76%`** trên cả 6 mô hình (`XGBoost: −0,01%`, `LR: +2,76%`). |
 | **5** | **Kiểm định 500 chuỗi** | 3/7 cặp không có ý nghĩa sau Holm; 4/7 dòng có **Cohen's d nằm ngoài khoảng tin cậy 95%**. | Cả **7/7 cặp đều có ý nghĩa mạnh** ($p_{\text{Holm}} \le 1,45 \times 10^{-5}$); **100% Cohen's d nằm chính xác tại trung điểm 95% CI**. |
 | **6** | **Tồn kho & Tối ưu $z^*$** | Viết công thức 4 ngày (`≈ 189 đv`) nhưng tính tĩnh 1 ngày (`≈ 13 đv`) bằng `0,05 × RMSE`; bỏ LR; giữ cứng `z = 1,65`. | Hàm tổn thất chuẩn $L(1,65) \approx 0,0206 < 0,05$ nên chi phí mô phỏng thực thấp hơn `8,9%–21,0%`; bổ sung LR; tối ưu $z^*$ Newsvendor giảm tới **`26,69%`** chi phí ở `3:1`. |
 
@@ -133,11 +133,11 @@ flowchart LR
 ```text
 IS403_DoAn/
 ├── docs/
-│   ├── Nhom15-BaoCao.docx                 # 📝 Báo cáo khoa học hoàn chỉnh chuẩn Springer LNCS (15 bảng, 9 hình 300 DPI)
+│   ├── Nhom15-BaoCao.docx                 # 📝 Báo cáo khoa học hoàn chỉnh 5 chương chuẩn Springer LNCS (15 bảng, 9 hình 300 DPI)
 │   ├── Slide_IS403.pdf                    # 🎞️ Slide thuyết trình bản PDF (18 slide chính + 2 phụ lục)
 │   ├── Slide_IS403.pptx                   # 🖥️ Slide thuyết trình bản gốc PowerPoint
 │   └── IS403_ThucNghiem.xlsx              # 📊 Bảng tổng hợp & công thức đối chiếu tự động Bảng 1–9
-├── figs/                                  # 🖼️ 2 sơ đồ kiến trúc (H0) & 9 biểu đồ kết quả 300 DPI (H1–H9)
+├── figs/                                  # 🖼️ Sơ đồ tổng quan pipeline (H0) & 9 biểu đồ kết quả 300 DPI (H1–H9)
 ├── notebooks/
 │   ├── utils.py                           # ⚙️ Hạ tầng dùng chung (SEED=42, Causal STL, tồn kho)
 │   ├── NB01_du_lieu_dac_trung.ipynb       # 1️⃣ Kiểm tra dữ liệu, chống rò rỉ & tạo 3 bộ feat_*_v2
