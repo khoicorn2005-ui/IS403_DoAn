@@ -10,7 +10,8 @@
 [![TensorFlow](https://img.shields.io/badge/TensorFlow%20%2F%20Keras-Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
 [![Google Colab](https://img.shields.io/badge/Google%20Colab-T4%20GPU-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
 [![Seed](https://img.shields.io/badge/Reproducible-SEED%20%3D%2042-16A34A?style=for-the-badge)](#)
-[![Report](https://img.shields.io/badge/B%C3%A1o%20c%C3%A1o-Springer%20LNCS%20(PDF)-1F4E79?style=for-the-badge)](docs/BaoCao_IS403.pdf)
+[![Report](https://img.shields.io/badge/B%C3%A1o%20c%C3%A1o-Springer%20LNCS%20(DOCX)-1F4E79?style=for-the-badge)](docs/Nhom15-BaoCao.docx)
+[![Slides](https://img.shields.io/badge/Slide-Thuy%E1%BA%BFt%20tr%C3%ACnh%20(PDF)-D97706?style=for-the-badge)](docs/Slide_IS403.pdf)
 
 [🎯 Tổng quan](#-tổng-quan-dự-án) • [⚙️ Quy trình](#-kiến-trúc-pipeline-chống-rò-rỉ) • [📈 Kết quả nổi bật](#-kết-quả-thực-nghiệm-nổi-bật) • [🔍 6 Phản biện trọng tâm](#-6-phát-hiện-phản-biện-bài-báo-gốc) • [🖼️ Thư viện biểu đồ](#️-thư-viện-biểu-đồ-300-dpi) • [🚀 Hướng dẫn chạy](#-hướng-dẫn-tái-lập-thực-nghiệm) • [👥 Thành viên](#-nhóm-thực-hiện)
 
@@ -132,10 +133,11 @@ flowchart LR
 ```text
 IS403_DoAn/
 ├── docs/
-│   ├── BaoCao_IS403.pdf                   # 📄 Báo cáo khoa học hoàn chỉnh (chuẩn Springer LNCS)
-│   ├── BaoCao_IS403.docx                  # 📝 Bản Word hoàn chỉnh (14 bảng, 9 hình 300 DPI)
+│   ├── Nhom15-BaoCao.docx                 # 📝 Báo cáo khoa học hoàn chỉnh chuẩn Springer LNCS (15 bảng, 9 hình 300 DPI)
+│   ├── Slide_IS403.pdf                    # 🎞️ Slide thuyết trình bản PDF (18 slide chính + 2 phụ lục)
+│   ├── Slide_IS403.pptx                   # 🖥️ Slide thuyết trình bản gốc PowerPoint
 │   └── IS403_ThucNghiem.xlsx              # 📊 Bảng tổng hợp & công thức đối chiếu tự động Bảng 1–9
-├── figs/                                  # 🖼️ Bộ 9 biểu đồ chất lượng xuất bản (300 DPI, H1–H9)
+├── figs/                                  # 🖼️ 2 sơ đồ kiến trúc (H0) & 9 biểu đồ kết quả 300 DPI (H1–H9)
 ├── notebooks/
 │   ├── utils.py                           # ⚙️ Hạ tầng dùng chung (SEED=42, Causal STL, tồn kho)
 │   ├── NB01_du_lieu_dac_trung.ipynb       # 1️⃣ Kiểm tra dữ liệu, chống rò rỉ & tạo 3 bộ feat_*_v2
@@ -145,9 +147,7 @@ IS403_DoAn/
 │   ├── NB04_kiem_dinh_thong_ke.ipynb      # 5️⃣ Paired t-test, Wilcoxon, Holm-Bonferroni & Cohen's d
 │   ├── NB05_chi_phi_ton_kho.ipynb         # 6️⃣ 4 kịch bản tồn kho (R, S), σ_val & tối ưu z* Newsvendor
 │   └── NB06_rossmann_xgboost.ipynb        # 7️⃣ Mở rộng quy mô Rossmann (1.115 cửa hàng)
-├── runs/                                  # 🧾 Nhật ký thực nghiệm chốt (JSON & CSV đối chiếu)
-├── _member_changelogs/                    # 📋 Nhật ký đồng bộ số liệu riêng cho từng thành viên
-└── BAO_CAO_KIEM_TOAN_IS403.{md,docx}      # 🛡️ Hồ sơ kiểm toán kỹ thuật nội bộ (9,6/10 — 0 lỗi)
+└── runs/                                  # 🧾 Nhật ký thực nghiệm chốt (JSON & CSV đối chiếu)
 ```
 
 > ⚠️ **Lưu ý dung lượng dữ liệu:** Các tệp dữ liệu lớn (`data/*.csv`, `data/features/*.parquet` ~257 MB) và tệp dự báo trung gian (`preds/*.parquet`, `runs/*.keras`) được loại trừ khỏi Git bằng `.gitignore` để kho lưu trữ gọn nhẹ. Bạn có thể tải bộ dữ liệu gốc miễn phí từ Kaggle theo hướng dẫn bên dưới và chạy `NB01` để tự tái tạo 100%.
